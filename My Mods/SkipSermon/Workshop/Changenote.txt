@@ -1,0 +1,1 @@
+Initial Workshop release of Skip Sermon 1.0.2: press Esc to skip sermon presentation while retaining the native ceremony completion and result logic.

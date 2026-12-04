@@ -1,0 +1,1 @@
+Initial Workshop release of Folio Planner 1.3.1: discovered-ingredient alchemy planning, ingredient preferences, rune-capacity checks, missing-rune item cards, and draggable recipe pins.

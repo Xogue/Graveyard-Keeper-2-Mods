@@ -1,0 +1,31 @@
+# Track only the source for Workshop mods and required build inputs.
+*
+!/.gitignore
+!/README.md
+!/My Mods/
+!/My Mods/FolioPlanner/
+!/My Mods/FolioPlanner/BookmarkGraphic.cs
+!/My Mods/FolioPlanner/FolioPlanner.csproj
+!/My Mods/FolioPlanner/FolioView.cs
+!/My Mods/FolioPlanner/modinfo.json
+!/My Mods/FolioPlanner/NativeTheme.cs
+!/My Mods/FolioPlanner/PinBoard.cs
+!/My Mods/FolioPlanner/Planner.cs
+!/My Mods/FolioPlanner/Plugin.cs
+!/My Mods/FolioPlanner/ResultCards.cs
+!/My Mods/FolioPlanner/Ui.cs
+!/My Mods/FolioPlanner/Workshop/
+!/My Mods/FolioPlanner/Workshop/Description.bbcode
+!/My Mods/FolioPlanner/Workshop/Changenote.txt
+!/My Mods/SkipSermon/
+!/My Mods/SkipSermon/modinfo.json
+!/My Mods/SkipSermon/Plugin.cs
+!/My Mods/SkipSermon/SermonEffects.cs
+!/My Mods/SkipSermon/SermonPatches.cs
+!/My Mods/SkipSermon/SermonPrompt.cs
+!/My Mods/SkipSermon/SermonSession.cs
+!/My Mods/SkipSermon/SkippableWait.cs
+!/My Mods/SkipSermon/SkipSermon.csproj
+!/My Mods/SkipSermon/Workshop/
+!/My Mods/SkipSermon/Workshop/Description.bbcode
+!/My Mods/SkipSermon/Workshop/Changenote.txt

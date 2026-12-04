@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <AssemblyName>Asylum.SkipSermon</AssemblyName>
+    <RootNamespace>Asylum.SkipSermon</RootNamespace>
+    <Version>1.0.2</Version>
+    <GameDirectory Condition="'$(GameDirectory)' == ''">D:\Gaming\Steam\steamapps\common\Graveyard Keeper 2</GameDirectory>
+    <ManagedDirectory>$(GameDirectory)\GraveyardKeeper2_Data\Managed</ManagedDirectory>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <Reference Include="BepInEx" HintPath="$(GameDirectory)\BepInEx\core\BepInEx.dll" Private="false" />
+    <Reference Include="0Harmony" HintPath="$(GameDirectory)\BepInEx\core\0Harmony.dll" Private="false" />
+    <Reference Include="Assembly-CSharp" HintPath="$(ManagedDirectory)\Assembly-CSharp.dll" Private="false" />
+    <Reference Include="LazyBearTechnology" HintPath="$(ManagedDirectory)\LazyBearTechnology.dll" Private="false" />
+    <Reference Include="FlowCanvas" HintPath="$(ManagedDirectory)\FlowCanvas.dll" Private="false" />
+    <Reference Include="ParadoxNotion" HintPath="$(ManagedDirectory)\ParadoxNotion.dll" Private="false" />
+    <Reference Include="UnityEngine" HintPath="$(ManagedDirectory)\UnityEngine.dll" Private="false" />
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(ManagedDirectory)\UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="UnityEngine.InputLegacyModule" HintPath="$(ManagedDirectory)\UnityEngine.InputLegacyModule.dll" Private="false" />
+    <Reference Include="UnityEngine.ParticleSystemModule" HintPath="$(ManagedDirectory)\UnityEngine.ParticleSystemModule.dll" Private="false" />
+    <Reference Include="UnityEngine.UI" HintPath="$(ManagedDirectory)\UnityEngine.UI.dll" Private="false" />
+    <Reference Include="UnityEngine.UIModule" HintPath="$(ManagedDirectory)\UnityEngine.UIModule.dll" Private="false" />
+    <Reference Include="UnityEngine.TextRenderingModule" HintPath="$(ManagedDirectory)\UnityEngine.TextRenderingModule.dll" Private="false" />
+    <Reference Include="Unity.TextMeshPro" HintPath="$(ManagedDirectory)\Unity.TextMeshPro.dll" Private="false" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="Tests\**\*.cs" />
+  </ItemGroup>
+  <Target Name="PackageMod" AfterTargets="Build">
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(MSBuildProjectDirectory)\Package\BepInEx\plugins\Asylum.SkipSermon" />
+    <Copy SourceFiles="modinfo.json" DestinationFolder="$(MSBuildProjectDirectory)\Package" />
+    <Copy SourceFiles="Workshop\Description.bbcode" DestinationFiles="Package\_description.bbcode" />
+    <Copy SourceFiles="Workshop\Changenote.txt" DestinationFiles="Package\_changenote.txt" />
+    <Copy SourceFiles="Workshop\Thumbnail.jpg" DestinationFiles="Package\Thumbnail.jpg" Condition="Exists('Workshop\Thumbnail.jpg')" />
+  </Target>
+</Project>
